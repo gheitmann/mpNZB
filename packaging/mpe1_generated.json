@@ -4,14 +4,14 @@
   "version": [
     1,
     5,
-    6,
-    999
+    7,
+    0
   ],
   "author": "gheitmann",
   "homepage": "https://github.com/gheitmann/mpNZB",
   "forum_page": "https://github.com/gheitmann/mpNZB",
   "description": "NZB downloader plugin for MediaPortal 1.39.",
-  "release_date": "2026-12-23T00:00:00",
+  "release_date": "2026-12-25T00:00:00",
   "files": [
     {
       "local": "packaging/payload/{219b617f-3003-4927-8b5e-b1c4618819c5}-mpNZB.dll",
@@ -22,136 +22,6 @@
       "local": "packaging/payload/{5541f540-0fa2-468f-be3b-f9fe23c33c17}-Sites.xml",
       "dest": "%Plugins%\\Windows\\Sites.xml",
       "update": "OverwriteIfOlder"
-    },
-    {
-      "local": "Skins/Titan/mpNZB.xml",
-      "dest": "%Skin%\\Titan\\mpNZB.xml",
-      "update": "NeverOverwrite"
-    },
-    {
-      "local": "Skins/aMPed/mpNZB.xml",
-      "dest": "%Skin%\\aMPed\\mpNZB.xml",
-      "update": "NeverOverwrite"
-    },
-    {
-      "local": "Skins/Apollo/mpNZB.xml",
-      "dest": "%Skin%\\Apollo\\mpNZB.xml",
-      "update": "AlwaysOverwrite"
-    },
-    {
-      "local": "Skins/Ares/mpNZB.xml",
-      "dest": "%Skin%\\Ares\\mpNZB.xml",
-      "update": "AlwaysOverwrite"
-    },
-    {
-      "local": "Skins/Athena/mpNZB.xml",
-      "dest": "%Skin%\\Athena\\mpNZB.xml",
-      "update": "AlwaysOverwrite"
-    },
-    {
-      "local": "Skins/Avallanche/mpNZB.xml",
-      "dest": "%Skin%\\Avallanche\\mpNZB.xml",
-      "update": "NeverOverwrite"
-    },
-    {
-      "local": "Skins/Avalon/mpNZB.xml",
-      "dest": "%Skin%\\Avalon\\mpNZB.xml",
-      "update": "NeverOverwrite"
-    },
-    {
-      "local": "Skins/Backdrop/mpNZB.xml",
-      "dest": "%Skin%\\Backdrop\\mpNZB.xml",
-      "update": "AlwaysOverwrite"
-    },
-    {
-      "local": "Skins/Black & White 1080/mpNZB.xml",
-      "dest": "%Skin%\\Black & White 1080\\mpNZB.xml",
-      "update": "NeverOverwrite"
-    },
-    {
-      "local": "Skins/Black Glass/mpNZB.xml",
-      "dest": "%Skin%\\Black Glass\\mpNZB.xml",
-      "update": "NeverOverwrite"
-    },
-    {
-      "local": "Skins/CLR/mpNZB.xml",
-      "dest": "%Skin%\\CLR\\mpNZB.xml",
-      "update": "NeverOverwrite"
-    },
-    {
-      "local": "Skins/DefaultWideHD/mpNZB.xml",
-      "dest": "%Skin%\\DefaultWideHD\\mpNZB.xml",
-      "update": "NeverOverwrite"
-    },
-    {
-      "local": "Skins/Fidelity 1.4/mpNZB.xml",
-      "dest": "%Skin%\\Fidelity 1.4\\mpNZB.xml",
-      "update": "AlwaysOverwrite"
-    },
-    {
-      "local": "Skins/Frames/mpNZB.xml",
-      "dest": "%Skin%\\Frames\\mpNZB.xml",
-      "update": "NeverOverwrite"
-    },
-    {
-      "local": "Skins/LCARS/mpNZB.xml",
-      "dest": "%Skin%\\LCARS\\mpNZB.xml",
-      "update": "NeverOverwrite"
-    },
-    {
-      "local": "Skins/Maya/mpNZB.xml",
-      "dest": "%Skin%\\Maya\\mpNZB.xml",
-      "update": "NeverOverwrite"
-    },
-    {
-      "local": "Skins/MayaHD/mpNZB.xml",
-      "dest": "%Skin%\\MayaHD\\mpNZB.xml",
-      "update": "NeverOverwrite"
-    },
-    {
-      "local": "Skins/mustayaluca/mpNZB.xml",
-      "dest": "%Skin%\\mustayaluca\\mpNZB.xml",
-      "update": "NeverOverwrite"
-    },
-    {
-      "local": "Skins/PureVisionHD 1080 XMAS 2026/mpNZB.xml",
-      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\mpNZB.xml",
-      "update": "NeverOverwrite"
-    },
-    {
-      "local": "Skins/PureVisionHD 1080/mpNZB.xml",
-      "dest": "%Skin%\\PureVisionHD 1080\\mpNZB.xml",
-      "update": "NeverOverwrite"
-    },
-    {
-      "local": "Skins/Reflex/mpNZB.xml",
-      "dest": "%Skin%\\Reflex\\mpNZB.xml",
-      "update": "NeverOverwrite"
-    },
-    {
-      "local": "Skins/StreamedMP/mpNZB.xml",
-      "dest": "%Skin%\\StreamedMP\\mpNZB.xml",
-      "update": "NeverOverwrite"
-    },
-    {
-      "local": "Skins/TITANIUS/mpNZB.xml",
-      "dest": "%Skin%\\TITANIUS\\mpNZB.xml",
-      "update": "NeverOverwrite"
-    },
-    {
-      "local": "Skins/Xface/mpNZB.xml",
-      "dest": "%Skin%\\Xface\\mpNZB.xml",
-      "update": "AlwaysOverwrite"
-    },
-    {
-      "local": "Skins/XFactor/mpNZB.xml",
-      "dest": "%Skin%\\XFactor\\mpNZB.xml",
-      "update": "NeverOverwrite"
-    },
-    {
-      "local": "Skins/Xtreme/mpNZB.xml",
-      "dest": "%Skin%\\Xtreme\\mpNZB.xml",
-      "update": "AlwaysOverwrite"
     }
   ]
 }

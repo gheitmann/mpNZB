@@ -12,11 +12,11 @@ readme is `README-upstream.md`.
 
 | Item | Value |
 |---|---|
-| Version | **1.5.5.999** (upstream 1.5.5.0, HEAD 93e2b3d) |
-| Package | `dist/mpNZB-1.5.5.999-MP139.mpe1` - 4 payload files, 73.0 KB |
+| Version | **1.5.7.0** (upstream 1.5.5.0, HEAD 93e2b3d) |
+| Package | `dist/mpNZB-1.5.7.0-MP139.mpe1` - 2 payload files |
 | Plugin | `%Plugins%\Windows\mpNZB.dll` - AnyCPU, .NET Framework 4.7.2, 86.528 B |
 | Data | `%Plugins%\Windows\Sites.xml` (upstream site definitions) |
-| Skin | `%Skin%\Titan\mpNZB.xml` (upstream Titan skin file) |
+| Skin | layouts are owned by the MediaPortal 1.39 skin packages; none shipped in the package |
 | Icon | `Installer\logo.png` (package icon) |
 
 Note: the upstream SABnzbd/NZB site URLs are from 2013; the plug-in loads and runs
@@ -32,6 +32,8 @@ but many of the bundled Usenet search sites are dead (see the compatibility list
   `MpeIndex`, `tools/package.py`: version 1.5.5.999; dependency on MediaPortal
   widened from "1.1.6.27644 only" to 1.4.0.0 - 1.999 (warning only);
   destinations `%Base%\plugins\windows\*` corrected to `%Plugins%\Windows\*`.
+- 1.5.7.0: removed all `%Skin%` payload (bundled `Skins/` tree and the old
+  `mpNZB.xml` copy); package keeps only `mpNZB.dll` and `Sites.xml`.
 
 ## Verification
 
