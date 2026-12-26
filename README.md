@@ -45,3 +45,15 @@ but many of the bundled Usenet search sites are dead (see the compatibility list
 | Package install (x64) | 6 files written; plugin loads from the package |
 
 Origin and licence: see `NOTICE.md`.
+
+<!-- final-verification-screenshots -->
+## Screenshots
+
+Curated screenshots from the MediaPortal 1.39 end-to-end verification (mpNZB, x64, seeded test data):
+
+| Skin | View | Screenshot |
+| --- | --- | --- |
+| Apollo | Main window | ![mpNZB – Apollo – Main window](docs/screenshots/x64-Apollo-main-01.png) |
+| Apollo | Interaction state | ![mpNZB – Apollo – Interaction state](docs/screenshots/x64-Apollo-interact-02.png) |
+| Ares | Main window | ![mpNZB – Ares – Main window](docs/screenshots/x64-Ares-main-01.png) |
+| Ares | Interaction state | ![mpNZB – Ares – Interaction state](docs/screenshots/x64-Ares-interact-02.png) |
